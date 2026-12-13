@@ -1,0 +1,138 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-06T15:30:00Z"
+ },
+ "title": "Architecture Studio Website - Design Direction",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1360,
+   "h": 4900,
+   "title": "v1 - basic direction (retired)",
+   "expand": "fill"
+  },
+  "A.dc.html": {
+   "x": 1480,
+   "y": 0,
+   "w": 1360,
+   "h": 2500,
+   "title": "Concept A - Monolith (chosen)",
+   "expand": "fill"
+  },
+  "B.dc.html": {
+   "x": 2960,
+   "y": 0,
+   "w": 1360,
+   "h": 2400,
+   "title": "Concept B - Aurora",
+   "expand": "fill"
+  },
+  "C.dc.html": {
+   "x": 4440,
+   "y": 0,
+   "w": 1360,
+   "h": 2500,
+   "title": "Concept C - Halftone",
+   "expand": "fill"
+  },
+  "Home.dc.html": {
+   "x": 0,
+   "y": 3000,
+   "w": 1360,
+   "h": 6600,
+   "title": "Monolith / Home",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Work.dc.html": {
+   "x": 1480,
+   "y": 3000,
+   "w": 1360,
+   "h": 5300,
+   "title": "Monolith / Work",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Project.dc.html": {
+   "x": 2960,
+   "y": 3000,
+   "w": 1360,
+   "h": 5400,
+   "title": "Monolith / Project page",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Studio.dc.html": {
+   "x": 4440,
+   "y": 3000,
+   "w": 1360,
+   "h": 5200,
+   "title": "Monolith / Studio",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Contact.dc.html": {
+   "x": 5920,
+   "y": 3000,
+   "w": 1360,
+   "h": 2700,
+   "title": "Monolith / Contact",
+   "expand": "fill",
+   "is_interactive": true
+  },
+  "Mobile.dc.html": {
+   "x": 7400,
+   "y": 3000,
+   "w": 390,
+   "h": 3400,
+   "title": "Monolith / Phone home",
+   "is_interactive": true
+  },
+  "Home2.dc.html": {
+   "x": 0,
+   "y": 9900,
+   "w": 1360,
+   "h": 6500,
+   "title": "Monolith v2 / Home (after unslop review)",
+   "expand": "fill",
+   "is_interactive": true
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "A.dc.html",
+  "B.dc.html",
+  "C.dc.html",
+  "Home.dc.html",
+  "Work.dc.html",
+  "Project.dc.html",
+  "Studio.dc.html",
+  "Contact.dc.html",
+  "Mobile.dc.html",
+  "Home2.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": 2760,
+   "text": "Monolith - full site",
+   "kind": "title1",
+   "maxW": 7800
+  },
+  "t2": {
+   "x": 0,
+   "y": 9660,
+   "text": "Monolith v2 - redesigned after the unslop review",
+   "kind": "title1",
+   "maxW": 1360
+  }
+ },
+ "designSystems": []
+}

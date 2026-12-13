@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Monolith Mobile</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;1,300;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0B0A09}
+a{color:#EDE6D8;text-decoration:none}a:hover{color:#C9A66B}
+@keyframes drift{0%{transform:translateY(0) scale(1);opacity:0}15%{opacity:.9}100%{transform:translateY(-880px) scale(.3);opacity:0}}
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes rise{from{transform:translateY(112%)}to{transform:none}}
+@keyframes zoom{from{transform:scale(1.18)}to{transform:scale(1)}}
+@keyframes beam{0%,100%{opacity:.15}50%{opacity:.55}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes fade{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+.hv{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}.hv:hover{transform:scale(1.05)}
+.ln{overflow:hidden;display:block}.ln>span{display:block;animation:rise 1.4s cubic-bezier(.2,.8,.2,1) both}
+.fd{animation:fade 1.2s cubic-bezier(.2,.8,.2,1) both}
+.row{transition:padding .5s,color .5s}.row:hover{padding-left:24px;color:#C9A66B}
+.inp{width:100%;box-sizing:border-box;background:transparent;border:0;border-bottom:1px solid #4A4236;color:#EDE6D8;font:300 20px 'Jost',sans-serif;padding:14px 0}
+</style>
+</helmet>
+<div style="background:#0B0A09;color:#EDE6D8;font-family:'Jost',sans-serif;font-weight:300">
+<div style="width:390px;overflow:hidden;background:#0B0A09"><div style="position:relative;overflow:hidden;height:820px;background:radial-gradient(ellipse at 70% 30%,#2A2118,#0B0A09 65%)"><div style="position:absolute;left:68%;top:0;width:2px;height:100%;background:linear-gradient(#C9A66B,transparent);animation:beam 5s ease-in-out infinite"></div><svg viewBox="0 0 390 820" preserveAspectRatio="xMaxYMax slice" style="position:absolute;inset:0;width:100%;height:100%" aria-hidden="true"><rect x="220" y="260" width="130" height="560" fill="#2A2118"/><rect x="330" y="400" width="60" height="420" fill="#1B1611"/><rect x="220" y="256" width="130" height="4" fill="#C9A66B"/></svg><sc-for list="{{pts}}" as="p" hint-placeholder-count="3"><div style="{{p.s}}"></div></sc-for><div style="position:relative;padding:28px 24px;display:flex;justify-content:space-between;align-items:center"><a href="Home.dc.html" style="font-family:'Cormorant Garamond',serif;font-size:22px;letter-spacing:.3em;text-transform:uppercase;font-weight:500">[Studio]</a><a href="Work.dc.html" aria-label="Menu" style="display:block;width:44px;height:44px;position:relative"><span style="position:absolute;left:8px;top:16px;width:28px;height:1px;background:#EDE6D8"></span><span style="position:absolute;left:8px;top:26px;width:20px;height:1px;background:#C9A66B"></span></a></div><div style="position:relative;padding:150px 24px 0"><div style="font-size:11px;letter-spacing:.35em;text-transform:uppercase;color:#C9A66B;margin-bottom:24px">Architecture · [City]</div><h1 style="margin:0;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:92px;line-height:.9;letter-spacing:-.025em"><span class="ln"><span>Built to</span></span><span class="ln"><span style="animation-delay:.18s"><i style="color:#C9A66B">outlast</i></span></span><span class="ln"><span style="animation-delay:.3s">time.</span></span></h1><a href="Work.dc.html" style="display:inline-block;margin-top:48px;border:1px solid #C9A66B;padding:16px 32px;font-size:11px;letter-spacing:.3em;text-transform:uppercase">Explore the work</a></div></div><div style="overflow:hidden;border-top:1px solid #2A2520;border-bottom:1px solid #2A2520;padding:16px 0;white-space:nowrap"><div style="display:inline-flex;animation:marq 26s linear infinite;font-family:'Cormorant Garamond',serif;font-size:52px;font-style:italic;font-weight:300;color:#3A3328"><span style="padding-right:32px">Residential — Hospitality — Cultural — </span><span style="padding-right:32px">Residential — Hospitality — Cultural — </span></div></div><div style="padding:72px 24px 24px"><div style="font-size:11px;letter-spacing:.35em;text-transform:uppercase;color:#C9A66B;margin-bottom:16px">Featured</div><h2 style="margin:0 0 28px;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:56px;line-height:.95">[Project <i>name]</i></h2><div style="position:relative;overflow:hidden;height:380px;background:linear-gradient(170deg,#6B5A44,#1B1611)"><div class="hv" style="position:absolute;inset:0"><svg viewBox="0 0 640 760" preserveAspectRatio="xMidYMax slice" style="width:100%;height:100%" aria-hidden="true"><rect x="120" y="180" width="400" height="900" fill="#EDE6D8" opacity=".92"/><rect x="170" y="240" width="60" height="900" fill="#2A2118"/><rect x="290" y="240" width="60" height="900" fill="#2A2118"/><rect x="410" y="240" width="60" height="900" fill="#2A2118"/><rect x="120" y="176" width="400" height="8" fill="#C9A66B"/></svg></div><div style="position:absolute;left:20px;bottom:20px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;background:#0B0A09;padding:7px 12px">[Project photograph]</div></div><div style="display:flex;justify-content:space-between;gap:16px;margin-top:20px;align-items:baseline"><div><div style="font-family:'Cormorant Garamond',serif;font-size:36px;line-height:1.1">[Project name]</div><div style="font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#8C8473;margin-top:6px">[Location] · [Year]</div></div><div style="font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#C9A66B">Residential</div></div></div><div style="padding:24px 24px 72px"><div style="position:relative;overflow:hidden;height:380px;background:linear-gradient(170deg,#A68B5B,#2A2118)"><div class="hv" style="position:absolute;inset:0"><svg viewBox="0 0 640 760" preserveAspectRatio="xMidYMax slice" style="width:100%;height:100%" aria-hidden="true"><polygon points="80,1100 80,320 320,160 560,320 560,1100" fill="#EDE6D8" opacity=".9"/><rect x="250" y="520" width="140" height="600" fill="#2A2118"/></svg></div><div style="position:absolute;left:20px;bottom:20px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;background:#0B0A09;padding:7px 12px">[Project photograph]</div></div><div style="display:flex;justify-content:space-between;gap:16px;margin-top:20px;align-items:baseline"><div><div style="font-family:'Cormorant Garamond',serif;font-size:36px;line-height:1.1">[Project name]</div><div style="font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:#8C8473;margin-top:6px">[Location] · [Year]</div></div><div style="font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:#C9A66B">Cultural</div></div></div><div style="border-top:1px solid #2A2520;padding:88px 24px;text-align:center"><h2 style="margin:0 0 32px;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:60px;line-height:.95">Let us imagine <i style="color:#C9A66B">yours.</i></h2><a href="Contact.dc.html" style="display:inline-block;border:1px solid #C9A66B;padding:16px 32px;font-size:11px;letter-spacing:.3em;text-transform:uppercase">Begin a conversation</a></div><div style="border-top:1px solid #2A2520;padding:40px 24px;font-size:13px;line-height:1.8;color:#8C8473">[Street address]<br>[email address] · [phone]<br>© [Year] [Studio]</div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":3400}}'>
+class Component extends DCLogic {
+renderVals() {
+const pts = [];
+for (let i = 0; i < 20; i++) {
+const x = (i * 37 + 11) % 100, sz = 2 + (i * 7) % 4, d = 9 + (i * 5) % 9, dl = -((i * 3) % 14);
+pts.push({ s: 'position:absolute;bottom:-10px;left:' + x + '%;width:' + sz + 'px;height:' + sz + 'px;border-radius:50%;background:#E3C48B;box-shadow:0 0 8px #C9A66B;animation:drift ' + d + 's linear ' + dl + 's infinite' });
+}
+return { pts };
+}
+}
+</script>
+</body>
+</html>
