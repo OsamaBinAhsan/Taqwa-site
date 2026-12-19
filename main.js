@@ -66,4 +66,42 @@
     });
     if (reduce) pb.hidden = true;
   }
+
+  // 5. site-visit form: builds a ready-to-send message for WhatsApp or email (no server needed)
+  var form = document.getElementById('visitForm');
+  if (form) {
+    var WA = '8801931877470', MAIL = 'taqwa.adltd@gmail.com';
+    var err = document.getElementById('visitErr');
+    var val = function (n) { return (form.elements[n].value || '').trim(); };
+    var build = function () {
+      var lines = [
+        'Hello Taqwa Architecture & Development Limited,',
+        'I would like: ' + val('want'),
+        'Project: ' + val('project'),
+        'Name: ' + val('name'),
+        'Phone: ' + val('phone')
+      ];
+      if (val('day')) lines.push('Preferred day and time: ' + val('day'));
+      if (val('msg')) lines.push('Message: ' + val('msg'));
+      return lines.join('\n');
+    };
+    form.addEventListener('click', function (e) {
+      var b = e.target.closest('[data-send]');
+      if (!b) return;
+      var ok = true;
+      ['name', 'phone'].forEach(function (n) {
+        var bad = !val(n);
+        form.elements[n].setAttribute('aria-invalid', bad ? 'true' : 'false');
+        if (bad) ok = false;
+      });
+      err.hidden = ok;
+      if (!ok) { form.querySelector('[aria-invalid="true"]').focus(); return; }
+      var text = build();
+      if (b.getAttribute('data-send') === 'wa') {
+        window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
+      } else {
+        window.location.href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent(val('want') + ': ' + val('project')) + '&body=' + encodeURIComponent(text);
+      }
+    });
+  }
 })();

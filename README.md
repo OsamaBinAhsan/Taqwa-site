@@ -1,14 +1,11 @@
 # Taqwa Architecture & Development Limited: website
 
-Static site (HTML, CSS, JS). No build step.
+Static site (HTML, CSS, JS). No build step. Upload so that `index.html` sits at the top level of the repository or folder.
 
 ## Deploy on Vercel
-1. Put this folder in a GitHub repo (or use `npx vercel` from this folder).
-2. Vercel: Add New > Project > import the repo. Framework Preset: Other. Build command: none. Output directory: leave empty (root).
-3. Deploy. Then add your domain under Project > Settings > Domains.
+Import the repository (or the folder). Framework Preset: Other. Build command and output directory: empty. Root Directory: empty.
 
-## Still to fill
-- Founded year, process steps and client testimonial in `index.html` (search for `[`).
-- Real photos: set `style="--photo:url(img/name.jpg)"` on each `.prow` (see comment in index.html).
-- Logo: replace the "taqwa" text in the nav and `favicon.svg`.
+## To add later
+
+- Logo files are in `img/`. Rafiq Village and Bakshibazaar have no photo yet: replace their grey shapes with a `.prow__photo` like the other rows.
 - Once the domain is live, add a canonical link and `og:image` in `<head>`.
