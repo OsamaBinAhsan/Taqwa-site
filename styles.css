@@ -285,3 +285,17 @@ body.paused .particles i,body.paused .ruler{animation-play-state:paused}
 .visit__consent a{text-decoration:underline}
 .visit__consent input{width:20px;height:20px;margin:2px 0 0;flex:none}
 .visit__ok{font-weight:600}
+
+/* ---------- zamzam tower: pictures and apartment plans ---------- */
+.tower__wide{flex:1 1 100%;min-width:0}
+.tower__wide .label--ink:first-child{margin-top:0}
+.tower__pics{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.tower__pics img{display:block;width:100%;height:auto;aspect-ratio:7/5;object-fit:cover}
+.tower__note{font-size:15px;margin-top:16px;max-width:620px}
+.tower__units{display:grid;grid-template-columns:repeat(2,1fr);gap:40px 32px}
+.tower__units h4{display:flex;justify-content:space-between;margin:0 0 12px;padding-top:12px;border-top:1px solid var(--ink);font-size:24px;font-weight:500;letter-spacing:-.02em}
+.tower__units a{display:block;background:#fff}
+.tower__units img{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:contain}
+@media (max-width:900px){
+  .tower__pics,.tower__units{grid-template-columns:1fr}
+}
