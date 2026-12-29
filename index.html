@@ -16,7 +16,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@200..800&display=swap" rel="stylesheet">
 <link rel="icon" href="favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=20261229">
 </head>
 <body>
 <a class="skip" href="#top">Skip to content</a>
@@ -228,7 +228,7 @@
         </select></div>
       <div class="field field--wide"><label for="f-day">Preferred day and time <span>(optional)</span></label><input id="f-day" name="day" type="text" placeholder="For example, Saturday morning"></div>
       <div class="field field--wide"><label for="f-msg">Message <span>(optional)</span></label><textarea id="f-msg" name="msg" rows="3"></textarea></div>
-      <div class="visit__trap" aria-hidden="true"><label>Company <input name="company" type="text" tabindex="-1" autocomplete="off"></label></div>
+      <div class="visit__trap" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden" aria-hidden="true"><label>Leave this empty <input name="leave_empty" type="text" tabindex="-1" autocomplete="off"></label></div>
       <label class="visit__consent field--wide"><input id="f-consent" name="consent" type="checkbox"> <span>Taqwa may keep these details and contact me about this request. <a href="https://app.taqwa-adltd.workers.dev/privacy" target="_blank" rel="noopener">How we use them</a></span></label>
       <div class="visit__actions field--wide">
         <button class="btn" type="button" data-send="team">Send request</button>
@@ -253,6 +253,6 @@
 </main>
 
 <button class="pause" id="pause" type="button" aria-pressed="false">Pause motion</button>
-<script src="main.js"></script>
+<script src="main.js?v=20261229"></script>
 </body>
 </html>

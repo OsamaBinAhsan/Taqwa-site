@@ -285,4 +285,3 @@ body.paused .particles i,body.paused .ruler{animation-play-state:paused}
 .visit__consent a{text-decoration:underline}
 .visit__consent input{width:20px;height:20px;margin:2px 0 0;flex:none}
 .visit__ok{font-weight:600}
-.visit__trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}

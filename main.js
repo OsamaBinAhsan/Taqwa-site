@@ -78,7 +78,8 @@
     var sendToTeam = function (button) {
       if (!form.elements.consent.checked) { fail('Please tick the box so that we may contact you.'); form.elements.consent.focus(); return; }
       var body = { consent: true };
-      ['name', 'phone', 'project', 'want', 'day', 'msg', 'company'].forEach(function (n) { body[n] = val(n); });
+      ['name', 'phone', 'project', 'want', 'day', 'msg'].forEach(function (n) { body[n] = val(n); });
+      body.company = val('leave_empty'); // only a robot fills this in
       button.disabled = true;
       fetch(ENQUIRY_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
         .then(function (r) { return r.json().then(function (a) { if (!r.ok) throw new Error(a.error); }); })
