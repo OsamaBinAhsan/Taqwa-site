@@ -279,3 +279,10 @@ body.paused .particles i,body.paused .ruler{animation-play-state:paused}
 .hero__title{top:190px}
 .hero__lede{width:min(560px,80vw)}
 @media (max-width:900px){.hero__title{top:150px}}
+
+/* "Send request": consent, confirmation, and a field that only robots fill in */
+.visit__consent{display:flex;gap:12px;align-items:flex-start;cursor:pointer}
+.visit__consent a{text-decoration:underline}
+.visit__consent input{width:20px;height:20px;margin:2px 0 0;flex:none}
+.visit__ok{font-weight:600}
+.visit__trap{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}

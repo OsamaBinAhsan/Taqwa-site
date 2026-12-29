@@ -207,7 +207,7 @@
   <section id="visit" class="visit" data-level="−1.50  SITE VISIT" data-tone="paper">
     <div class="visit__head rv">
       <h2>book a<br>site visit</h2>
-      <p>Tell us which project and when. Your message opens in WhatsApp or your email app, ready to send. Nothing is stored on this site.</p>
+      <p>Tell us which project and when. Send it straight to our team, or open it as a message in WhatsApp or your email app.</p>
     </div>
     <form class="visit__form rv" id="visitForm" novalidate>
       <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
@@ -228,11 +228,15 @@
         </select></div>
       <div class="field field--wide"><label for="f-day">Preferred day and time <span>(optional)</span></label><input id="f-day" name="day" type="text" placeholder="For example, Saturday morning"></div>
       <div class="field field--wide"><label for="f-msg">Message <span>(optional)</span></label><textarea id="f-msg" name="msg" rows="3"></textarea></div>
+      <div class="visit__trap" aria-hidden="true"><label>Company <input name="company" type="text" tabindex="-1" autocomplete="off"></label></div>
+      <label class="visit__consent field--wide"><input id="f-consent" name="consent" type="checkbox"> <span>Taqwa may keep these details and contact me about this request. <a href="https://app.taqwa-adltd.workers.dev/privacy" target="_blank" rel="noopener">How we use them</a></span></label>
       <div class="visit__actions field--wide">
-        <button class="btn" type="button" data-send="wa">Send on WhatsApp <span aria-hidden="true">↗</span></button>
+        <button class="btn" type="button" data-send="team">Send request</button>
+        <button class="btn btn--ghost" type="button" data-send="wa">Send on WhatsApp <span aria-hidden="true">↗</span></button>
         <button class="btn btn--ghost" type="button" data-send="mail">Send by email</button>
       </div>
       <p class="visit__err" id="visitErr" role="alert" hidden>Please add your name and phone number.</p>
+      <p class="visit__ok" id="visitOk" role="status" hidden></p>
     </form>
   </section>
 

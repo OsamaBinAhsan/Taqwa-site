@@ -67,11 +67,25 @@
     if (reduce) pb.hidden = true;
   }
 
-  // 5. site-visit form: builds a ready-to-send message for WhatsApp or email (no server needed)
+  // 5. site-visit form: "Send request" saves the enquiry in the Taqwa dashboard.
+  //    WhatsApp and email open a ready-to-send message instead and need no server.
   var form = document.getElementById('visitForm');
   if (form) {
+    var ENQUIRY_URL = 'https://app.taqwa-adltd.workers.dev/api/enquiry';
     var WA = '8801931877470', MAIL = 'taqwa.adltd@gmail.com';
-    var err = document.getElementById('visitErr');
+    var err = document.getElementById('visitErr'), done = document.getElementById('visitOk');
+    var fail = function (text) { err.textContent = text; err.hidden = false; };
+    var sendToTeam = function (button) {
+      if (!form.elements.consent.checked) { fail('Please tick the box so that we may contact you.'); form.elements.consent.focus(); return; }
+      var body = { consent: true };
+      ['name', 'phone', 'project', 'want', 'day', 'msg', 'company'].forEach(function (n) { body[n] = val(n); });
+      button.disabled = true;
+      fetch(ENQUIRY_URL, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+        .then(function (r) { return r.json().then(function (a) { if (!r.ok) throw new Error(a.error); }); })
+        .then(function () { form.reset(); done.textContent = 'Thank you. Your request has reached our team, and we will contact you.'; done.hidden = false; done.scrollIntoView({ block: 'nearest' }); })
+        .catch(function (e) { fail(e instanceof TypeError || !e.message ? 'That did not go through. Please use WhatsApp or call us.' : e.message); })
+        .then(function () { button.disabled = false; });
+    };
     var val = function (n) { return (form.elements[n].value || '').trim(); };
     var build = function () {
       var lines = [
@@ -85,6 +99,7 @@
       if (val('msg')) lines.push('Message: ' + val('msg'));
       return lines.join('\n');
     };
+    form.elements.consent.addEventListener('change', function () { err.hidden = true; });
     form.addEventListener('click', function (e) {
       var b = e.target.closest('[data-send]');
       if (!b) return;
@@ -94,8 +109,10 @@
         form.elements[n].setAttribute('aria-invalid', bad ? 'true' : 'false');
         if (bad) ok = false;
       });
-      err.hidden = ok;
+      err.hidden = ok; done.hidden = true;
+      err.textContent = 'Please add your name and phone number.';
       if (!ok) { form.querySelector('[aria-invalid="true"]').focus(); return; }
+      if (b.getAttribute('data-send') === 'team') { sendToTeam(b); return; }
       var text = build();
       if (b.getAttribute('data-send') === 'wa') {
         window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
